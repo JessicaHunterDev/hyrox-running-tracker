@@ -43,3 +43,13 @@ Jessica Hunter
 Information Technology student at DeVry University with a 4.0 GPA and aspiring software engineer.
 
 This project is part of my ongoing software development learning journey.
+## Software Testing
+
+The program was tested in Visual Studio Code using Python.
+
+| Test Case | Expected Result | Status |
+|---|---|---|
+| Weekly goal reached (10 miles) | Congratulations message | Passed |
+| Weekly goal not reached (4 miles) | 6 miles remaining | Passed |
+| Decimal mileage input | Accurate calculation | Passed |
+| Zero-mile rest days | Accepted input | Passed |
